@@ -1,0 +1,130 @@
+#works {
+    margin: 0 auto;
+    min-height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 60rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+/* TITLE */
+.worksTitle {
+    margin: 1rem 0;
+    font-size: 3rem;
+}
+
+/* INTRO */
+.workDesc {
+    font-weight: 300;
+    font-size: 1rem;
+    max-width: 45rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+/* IMAGE PREVIEW */
+.worksImgs {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.worksImg {
+    height: 20rem;
+    max-width: 18rem;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.worksImg:hover {
+    transform: scale(1.08);
+    box-shadow: 0 14px 30px rgba(59, 55, 55, 0.6);
+}
+
+/* PROJECT SECTIONS */
+.projectsSection {
+    width: 100%;
+    max-width: 50rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+/* CATEGORY */
+.categoryTitle {
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+}
+
+.categoryNote {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 1.5rem;
+}
+
+/* 🔥 PROJECT CARD — STRONG HOVER */
+.projectItem {
+    background: #2a2a2a;               /* DARK CARD */
+    border: 2px solid transparent;
+    border-radius: 0.75rem;
+    padding: 1.4rem;
+    margin-bottom: 1.4rem;
+    transition: all 0.25s ease;
+}
+
+/* 🔥🔥 VERY VISIBLE HOVER */
+.projectItem:hover {
+    transform: translateY(-10px);
+    border-color: #ffffff;
+    background: #2a2a2a;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+.projectItem h4 {
+    font-size: 1.15rem;
+    margin-bottom: 0.4rem;
+}
+
+.projectItem p {
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: #ddd;
+    margin-bottom: 0.3rem;
+}
+
+.projectItem span {
+    font-size: 0.85rem;
+    color: #bbb;
+}
+
+/* SEE MORE BUTTON */
+.workBtn {
+    margin: 0rem 0 3rem;
+    padding: 0.6rem 2.8rem;
+    border: none;
+    border-radius: 2rem;
+    background: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.workBtn:hover {
+    background: #eaeaea;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* MOBILE */
+@media screen and (max-width: 585px) {
+    .worksImg {
+        height: 48vw;
+    }
+}

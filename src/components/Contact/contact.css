@@ -1,0 +1,132 @@
+#contactPage {
+    min-height: calc(100vh - 4rem);
+    width: 100vw;
+    max-width: 60rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* 🔹 TITLE (REDUCED GAP BELOW) */
+.contactpageTitle {
+    margin-bottom: 0.8rem;   /* 🔥 reduced from 2.5rem */
+}
+
+/* 🔹 DESCRIPTION TEXT (CLOSER TO TITLE) */
+.clientDesc {
+    margin-top: 0;           /* keep tight */
+    margin-bottom: 0.2rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* 🔹 CLIENT / TECH ICON ROW */
+.clientImgs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-top: 0.2rem;
+}
+
+/* 🔹 BIG TECH ICONS */
+.clientImg {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin-left: -70px;
+    transition: transform 0.2s ease;
+}
+
+.clientImg:first-child {
+    margin-left: 0;
+}
+
+.clientImg:hover {
+    transform: scale(1.1);
+}
+
+/* ============================= */
+/* 🔹 CONTACT SECTION */
+/* ============================= */
+
+.contactDesc {
+    padding: 1rem;
+    font-size: medium;
+    font-weight: 300;
+}
+
+/* 🔹 CONTACT FORM */
+.contactForm {
+    margin: 1rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90vw;
+    max-width: 60rem;
+}
+
+.name,
+.email,
+.msg {
+    font-size: medium;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0.5rem 0;
+    padding: 0.5rem 1rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background: rgb(40, 40, 40);
+}
+
+.submitBtn {
+    background: white;
+    border: none;
+    border-radius: 0.5rem;
+    margin: 2rem 0;
+    padding: 0.75rem 3.5rem;
+    cursor: pointer;
+}
+
+/* ============================= */
+/* 🔹 SOCIAL ICONS */
+/* ============================= */
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* OUTER CIRCLE (same for all) */
+.iconWrap {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* DEFAULT ICON SIZE */
+.iconWrap img {
+    width: 55%;
+    height: 55%;
+    object-fit: contain;
+}
+
+/* 🔥 LINKEDIN MATCH FIX */
+.iconWrap.linkedin img {
+    width: 80% !important;
+    height: 80% !important;
+    transform: scale(1.05);
+}
+
+/* HOVER */
+.iconWrap:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
